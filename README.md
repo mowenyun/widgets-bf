@@ -20,6 +20,7 @@
 - 来源：`https://raw.githubusercontent.com/huangxd-/ForwardWidgets/refs/heads/main/widgets.fwd`
 - Widgets：`9`
 - 成功镜像 js：`8`
+- 🎁 孤儿组件（上游已删但本地保留）：`1`
 
 ### ec Widgets (`ec`)
 - 来源：`https://raw.githubusercontent.com/EmrysChoo/ForwardWidgets/refs/heads/main/Widgets.fwd`
